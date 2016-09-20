@@ -23,3 +23,5 @@ On an individual level, we hope that each participant comes away from this proje
 9/13/16 - Week 2 - Udemy Videos: Section 1: Python Basics, Section 2: Flow Control
 
 9/20/16 - Week 3 - Udemy Videos: Section 3: Functions, Section 4: Handling Errors with Try/Except, Section 5: Writing a Complete Program: Guess the Number
+
+9/27/16 - Week 4 - Udemy Videos: Section 6: Lists, Section 7: Dictionairies
