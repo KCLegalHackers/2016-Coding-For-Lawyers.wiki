@@ -16,7 +16,7 @@ For now we are using the content from [Automate the Boring Stuff](https://automa
 On an individual level, we hope that each participant comes away from this project with a working knowledge of Python demonstrated through a series of projects. On a group level, we hope this project will be able to serve as a set of guidelines for other [Legal Hackers](http://legalhackers.org) groups seeking to provide a resource for lawyers interested in code.
 
 ---
-*Below is a log of the assignments covered*
+*Below is a log of the assignments covered and a bulleted recap of what issues were covered in the material*
  
 ###9/6/16 - Week 1 - Introduction to the course, introduction to GitHub, scoping phase
 
