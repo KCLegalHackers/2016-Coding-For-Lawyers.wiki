@@ -4,10 +4,14 @@ Each week of the Coding for Lawyers class, one group member is asked to bring in
 
 The catalog of tools will be listed here:
 
-## Yoast SEO (@CSBCounsel)
+**##Gqueues (@lawsonlaw - Terry Lawson)**
 
-## MailChimp (@CSBCounsel)
+**##Chromecast (@lawsonlaw - Terry Lawson)**
 
-## DocuSign (@CSBCounsel)
+**## Yoast SEO (@CSBCounsel)**
+
+**## MailChimp (@CSBCounsel)**
+
+**## DocuSign (@CSBCounsel)**
 
 
