@@ -24,7 +24,7 @@ On an individual level, we hope that each participant comes away from this proje
 
 9/20/16 - Week 3 - Udemy Videos: Section 3: Functions, Section 4: Handling Errors with Try/Except, Section 5: Writing a Complete Program: Guess the Number
 
-Global and Local Scopes
+
   * A scope can be thought of as an area of the source code, and as a container of variables.
   * The global scope is code outside of all functions. Variables assigned here are global variables.
   * Each function’s code is in it’s own local scope. Variables assigned here are local variables.
@@ -77,3 +77,11 @@ Global and Local Scopes
   * startswith() and endswith() also return bools.
   * ‘,’.join([‘cat’, ‘dog’]) returns a string that combines the strings in a list.
   * ‘Hello World’.split() returns a list of strings, split from the string its called on.
+  * The shebang line tells your computer that you want to run the script using Python 3.
+  * On Windows, you can bring up the Run dialog by pressing Win+R
+  * A batch file can save you a lot of typing by running multiple commands
+  * The batch files you’ll make will look like this:
+    * @py C:\Users\Al\MyPythonScripts\hello.py%*
+    * @pause
+  * You’ll need to add the MyPythonScripts folder to the PATH environment variable first
+  * Command-line arguments can be read in the sys.argv list.
