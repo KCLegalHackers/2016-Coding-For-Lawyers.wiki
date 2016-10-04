@@ -13,7 +13,7 @@ The catalog of tools will be listed here:
 ## Yoast SEO 
 * @CSBCounsel
 * Yoast is a free (with paid premium model) plugin for Wordpress. It helps you identify if your site is optimized for SEO. It also lets you specific what image and description will be shared if someone shares a link to your post on social media. It is really helpful.
-* yoast.com/wordpress/plugins/seo/
+* www.yoast.com/wordpress/plugins/seo/
 
 ## MailChimp 
 * @CSBCounsel
