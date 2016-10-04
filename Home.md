@@ -1,30 +1,74 @@
 Welcome to the CodingForLawyers wiki!
 
 
-###Overview
+##Overview
 The motivation of this project has arisen following a series of conferences, meetups, and other personal experiences with the common goals of making both lawyers and the legal system more efficient and more accessible for our community. The project was truly operationalized after [@bryangw1](https://github.com/bryangw1) and [@CSBCounsel](https://github.com/CSBCounsel) met for coffee in late August.
 
 Since that meeting, the group has established course materials, a meeting time, and course goals. Weekly assignments will be updated below:
 
-###Course Materials
+##Course Materials
 For now we are using the content from [Automate the Boring Stuff](https://automatetheboringstuff.com) and the instructional videos from [Udemy](http://udemy.com/automate/). Automate the Boring Stuff is a free resource. The videos from Udemy are written by the same guy who wrote Automate the Boring Stuff, have a list price of $50.00, and can be found at a discount for 25.00 [here](http://inventwithpython.com/blog/2015/09/21/automate-the-boring-stuff-with-python-online-course-now-available/).
 
-###Meeting Time
+##Meeting Time
  6:00 pm on Tuesdays at Think Big *except for election night.
 
-###Course Goals
+##Course Goals
 On an individual level, we hope that each participant comes away from this project with a working knowledge of Python demonstrated through a series of projects. On a group level, we hope this project will be able to serve as a set of guidelines for other [Legal Hackers](http://legalhackers.org) groups seeking to provide a resource for lawyers interested in code.
 
 ---
 *Below is a log of the assignments covered*
  
-9/6/16 - Week 1 - Introduction to the course, introduction to GitHub, scoping phase
+###9/6/16 - Week 1 - Introduction to the course, introduction to GitHub, scoping phase
 
-9/13/16 - Week 2 - Udemy Videos: Section 1: Python Basics, Section 2: Flow Control
+### 9/13/16 - Week 2 - Udemy Videos: Section 1: Python Basics, Section 2: Flow Control
 
-9/20/16 - Week 3 - Udemy Videos: Section 3: Functions, Section 4: Handling Errors with Try/Except, Section 5: Writing a Complete Program: Guess the Number
+  * Explain what you are trying to do, not just what you did
+  * If you get an error message, specify the point at which the error happens
+  * Copy and paste the entire error message and your code into a pastebin site like pastebin.com or gist.github.com
+  * Explain what you have already tried to do to solve your problem
+  * List the version of Python you're using
+  * IDLE is an editor.
+  * Interactive Shell (>>>) & File Editor
+  * Expressions = Values + Operations
+  * Int, Float, String
+  * Type programs into the file editor
+  * The execution starts at the top and moves down
+  * # comments are ignored by Python
+  * Functions are mini-programs in your program
+  * print() displays the value passed to it
+  * input() lets user type in a value
+  * len() takes a string value and returns an integer value of the string's length
+  * int(), str(), and float() convert values' data type
+  * Boolean Data Type: True, False
+  * Comparison Operators: ==, !=, <, >, <=, >=
+  * == is comparison, = is assignment
+  * Boolean Operators: and, or, not
+  * An if statement can be used to conditionally execute code, depending on whether or not the if statement's condition is True or False
+  * An elif (that is, "else if") statement can follow an if statement. Its block executes if its condition is True and all of the previous conditions have been False.
+  * An else statement comes at the end. It's block is executed if all of the previous conditions have been False.
+  * The values, 0, 0.0, and the empty string are considered to be Falsey values. When used in conditions they are considered False. You can always see for yourself which values are Truthy or Falsey by passing them to the bool() function.
+  * When the execution reaches the end of a while statement's block, it jumps back to the start to re-check the condition.
+  * Press Ctrl-C to interrupt an infinite loop.
+  * A break statement causes the execution to immediately leave the loop, without re-checking the condition.
+  * A continue statement causes the execution to immediately jump back to the start of the loop and re-check the condition.
+  * for loops will loop a specific number of times.
+  * The range() function called with one, two, or three arguments
+  * break and continue can be used in for loops.
 
+###9/20/16 - Week 3 - Udemy Videos: Section 3: Functions, Section 4: Handling Errors with Try/Except, Section 5: Writing a Complete Program: Guess the Number
 
+  * You can import modules and get access to new functions.
+  * The modules that come with Python are called the standard library, but you can also install third-party modules using the pip tool.
+  * the sys.exit() function will immediately quit your program
+  * The pyperclip third-party module has copy() and paste() functions for reading and writing text to the clipboard.
+  * Functions are like a mini-program inside your program.
+  * The main point of functions is to get rid of duplicate code.
+  * The def statement defines a function.
+  * The input to functions are arguments. The output is the return value.
+  * The parameters are the variables in between the function's parentheses in the def statement.
+  * The return value is specified using the return statement.
+  * Every function has a return value. If your function doesn't have a return statement, the default value is None.
+  * Keyword arguments to functions are usually for optional arguments. The print() function has keyword arguments and end sep.
   * A scope can be thought of as an area of the source code, and as a container of variables.
   * The global scope is code outside of all functions. Variables assigned here are global variables.
   * Each function’s code is in it’s own local scope. Variables assigned here are local variables.
@@ -32,9 +76,7 @@ On an individual level, we hope that each participant comes away from this proje
   * Code in a function’s local scope cannot use variables in any another other function’s local scope.
   * If there’s an assignment statement for a variable in a function, that is a local variable. 
   
-
-
-9/27/16 - Week 4 - Udemy Videos: Section 6: Lists, Section 7: Dictionaries
+###9/27/16 - Week 4 - Udemy Videos: Section 6: Lists, Section 7: Dictionaries
 
   * A list is a value that contains multiple values.
   * The values in a list are also called items.
@@ -65,7 +107,7 @@ On an individual level, we hope that each participant comes away from this proje
   * Changes made to a list in a function will affect the list outside the function
   * the \ line continuation character can be used to stretch Python instructions across multiple lines.
 
-10/3/16 - Week 5 - Udemy Videos: Section 8: More About Strings, Section 9: Running Programs from the Command Line
+###10/3/16 - Week 5 - Udemy Videos: Section 8: More About Strings, Section 9: Running Programs from the Command Line
   * Table 6-1 of the automate the boring stuff book has escape characters
   * Strings can begin and end with double quotes.
   * Escape characters let you put quotes and other characters that are hard to type inside strings
