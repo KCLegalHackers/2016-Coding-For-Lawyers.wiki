@@ -30,14 +30,14 @@ The catalog of tools will be listed here:
 * www.docusign.com
 
 ##Gqueues
-* @lawsonlaw
-* Type of tool
-* Summary
-* Link
+* @lawsonlaw Terry Lawson
+* Type of tool: Cloud Software Task List
+* Summary: Integrates well with Google Apps. Share lists with others so you can create and edit tasks together. Stay in sync across your company, team, or people you choose from Google Contacts. Allows tasks to be placed on Google Calendar, or you can make a task while in email.  Very easy to move tasks around, create subtask groups, and categorize tasks by type. For me, the best overall task list.
+* Link: www.gqueues.com 
 
 ##Chromecast
 * @lawsonlaw
-* Type of tool
-* Summary
-* Link
+* Type of tool:Hardware to make presentations easier
+* Summary: I frequently use Chromecast as an easy way to throw ideas up on a big TV from a chromebook or desktop.  This allows easier meetings when you want to share ideas, work on a draft as a group, or have meetings.  Anything you can show in a browser works great, including presentations like Powerpoint, Google Slides, etc.  Since this works across your WiFi connection, you can cut the cord and not be chained by the length of your HDMI cable.  For $35, this is hardly more than a cable would cost, but you can do so much more with it.  PS: a 4k capable Chromecase Ultra will soon be available for twice the price.
+* Link: www.google.com/chromecast/tv/chromecast/
 
