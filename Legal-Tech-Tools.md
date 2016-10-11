@@ -83,3 +83,12 @@ The catalog of tools will be listed here:
 * Text Editor
 * Atom is a great text editor that is more intuitive than the idle editor
 * https://atom.io
+
+## Spideroak
+* Encryption
+
+## Proton Mail
+* Encryption
+
+## PGP
+* Encryption
