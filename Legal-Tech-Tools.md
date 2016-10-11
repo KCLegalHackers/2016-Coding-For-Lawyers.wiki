@@ -99,3 +99,13 @@ The catalog of tools will be listed here:
 ## PGP
 * Encryption
 * http://www.pgpi.org/doc/pgpintro/
+
+## Asana
+* CRM
+
+## Lexicata
+* CRM
+
+## Evernote
+* Partially CRM
+
