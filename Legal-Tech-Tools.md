@@ -78,3 +78,8 @@ The catalog of tools will be listed here:
 * https://slack.com/is
 
 
+## Atom
+* @bryangw
+* Text Editor
+* Atom is a great text editor that is more intuitive than the idle editor
+* https://atom.io
