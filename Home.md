@@ -127,3 +127,50 @@ On an individual level, we hope that each participant comes away from this proje
     * @pause
   * You’ll need to add the MyPythonScripts folder to the PATH environment variable first
   * Command-line arguments can be read in the sys.argv list.
+
+###10/11/16 - Week 6 - Udemy Videos: Section 10: Regular Expressions
+
+
+  * Regular expressions are mini-language for specifying text patterns. Writing code to do pattern matching without regular expressions is a huge pain
+  * Regex strings often use \ backslashes (like \d) so they are often raw strings: r’\d\
+  * Import the re module first
+  * Call the re.compile() function to create a regex object
+  * Call the regex object’s search() method to create a match object
+  * Call the match object’s group() method to get the matched string
+  * \d is the regex for a numeric digit character
+  * Groups are created in regex strings with parentheses
+  * The first set of parentheses is group 1, the second is 2, and so on
+  * Calling group() or group(0) returns the full matching string, group (1) returns group 1’s matching string, and so on
+  * Use \( and \) to match literal parentheses in the regex string
+  * The | pipe can match one of many possible groups
+  * The ? says the group matches zero or one times
+  * The * says the group matches zero or more times
+  * The + says the group matches one or more times
+  * The curly braces with two numbers matches a minimum and maximum number of times
+  * Leaving out the first or second number in the curly braces says there is no minimum or maximum
+  * Greedy matching match the longest string possible, nongryeedy matching match the shortest string possible
+  * Putting a question mark after the curly braces makes it do a nongryeedy match
+  * search() returns match objects
+  * findall() returns a list of strings
+  * Table 7-1
+    * \d = Any numeric digit from 0 to 9.
+    * \D = Any character that is not a numeric digit from 0 to 9.
+    * \w = Any letter, numeric digit, or the underscore character. (Think of this as matching “word” characters.)
+    * \W = Any character that is not a letter, numeric digit, or the underscore character.
+    * \s = Any space, tab, or newline character. (Think of this as matching “space” characters.)
+    * \S =  Any character that is not a space, tab, or newline.
+  * The regex method findall() is passed a string, and returns all matches in it, not just the first match
+  * If the regex has 0 or 1 group, findall() returns a list of strings
+  * If the regex has 2 or more groups, findall() returns a list of tuples of strings
+  * \d is a shorthand character class that matches digits. \w matches word characters, \s matches whitespace characters
+  * The uppercase shorthand character classes \D, \W, \S match characters that are not digits, word characters, or spaces
+  * You can make your own character classes with square brackets: [aeiou]
+  * A ^ caret makes it a negative character class, matching anything not in the brackets 
+  * ^ means the string must start with the pattern, $ means the string must end with the pattern. Both mean the entire string must match the pattern
+  * The .dot is a wildcard; it matches anything except new lines.
+  * Pass re.DOTALL as the second argument to re.compile() to pass the .dot match new lines as well
+  * Pass re.I as the second argument to re.compile() to make the matching case-insensitive
+  * The sub() regex method will substitute matches with some other text
+  * Using \1, \2, and so on will substitute 1, 2, etc. in the regex pattern
+  * Passing re.VERBOSE lets you add whitespace and comments to the regex string passed to re.compile()
+  * If you want to pass multiple arguments (re.DOTALL, re.IGNORECASE, re.VERBOSE), combine them with the | bitwise operator.
