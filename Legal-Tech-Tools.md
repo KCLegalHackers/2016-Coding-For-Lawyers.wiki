@@ -63,7 +63,7 @@ The catalog of tools will be listed here:
 * @bryangw
 * Contract Review Service
 * KM Standards allows you to build model forms from your own agreements, audit entire contract sets, and quickly review incoming contracts.
-* http://kmstandards.com
+* http://kmstandards.com ; https://www.youtube.com/watch?v=HtSn59uCgZ0 
 
 ## Unbundled Attorney
 * @bryangw
