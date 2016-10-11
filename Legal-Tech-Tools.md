@@ -13,31 +13,68 @@ The catalog of tools will be listed here:
 
 ## Yoast SEO 
 * @CSBCounsel
-* Type of tool
+* Search Engine Optimization Tool
 * Yoast is a free (with paid premium model) plugin for Wordpress. It helps you identify if your site is optimized for SEO. It also lets you specific what image and description will be shared if someone shares a link to your post on social media. It is really helpful.
 * www.yoast.com/wordpress/plugins/seo/
 
 ## MailChimp 
 * @CSBCounsel
-* Type of tool
+* Email Management Tool
 * I use mailchimp for monthly email newsletters. Once the template is set up, it is really easy (assuming you have content - but since I blog weekly, it is easy). Most importantly, I really like their automation tools so people that sign up for my newsletter gets an intro email from me. You can automate even further, but I don't do that right now for my firm.
 * www.mailchimp.com
 
 ## DocuSign 
 * @CSBCounsel
-* Type of tool
-* This is one of my favoriate tools. I use it to get signatures on engagement letters and when I process signatures for clients, I always use this. It speeds up the signing process and helps everyone get copies. It also provides an audit trail to prove who signed it.
+* Document Authorization/Verification
+* This is one of my favorite tools. I use it to get signatures on engagement letters and when I process signatures for clients, I always use this. It speeds up the signing process and helps everyone get copies. It also provides an audit trail to prove who signed it.
 * www.docusign.com
 
 ##Gqueues
 * @lawsonlaw Terry Lawson
-* Type of tool: Cloud Software Task List
-* Summary: Integrates well with Google Apps. Share lists with others so you can create and edit tasks together. Stay in sync across your company, team, or people you choose from Google Contacts. Allows tasks to be placed on Google Calendar, or you can make a task while in email.  Very easy to move tasks around, create subtask groups, and categorize tasks by type. For me, the best overall task list.
+* Cloud Software Task List
+* Integrates well with Google Apps. Share lists with others so you can create and edit tasks together. Stay in sync across your company, team, or people you choose from Google Contacts. Allows tasks to be placed on Google Calendar, or you can make a task while in email.  Very easy to move tasks around, create subtask groups, and categorize tasks by type. For me, the best overall task list.
 * Link: www.gqueues.com 
 
 ##Chromecast
 * @lawsonlaw
-* Type of tool:Hardware to make presentations easier
+* Hardware to make presentations easier
 * Summary: I frequently use Chromecast as an easy way to throw ideas up on a big TV from a chromebook or desktop.  This allows easier meetings when you want to share ideas, work on a draft as a group, or have meetings.  Anything you can show in a browser works great, including presentations like Powerpoint, Google Slides, etc.  Since this works across your WiFi connection, you can cut the cord and not be chained by the length of your HDMI cable.  For $35, this is hardly more than a cable would cost, but you can do so much more with it.  PS: a 4k capable Chromecase Ultra will soon be available for twice the price.
 * Link: www.google.com/chromecast/tv/chromecast/
+
+## legal.io
+* @bryangw
+* Legal Market Network
+* Legal.io provides marketplace infrastructure to legal service enterprises to coordinate content, community and commerce through their own branded online platforms. Legal.io’s award-winning collaborative software platform is used by law firms, bar associations, and legal aid organizations to improve the experience of getting an attorney for clients and reduce overhead for firms of various shapes and sizes, all while increasing revenues and improving engagement.
+* https://www.legal.io
+
+## CommonAccord
+* @bryangw
+* Model Documents Initiative
+* CommonAccord is an initiative to create global codes of legal transacting by codifying and automating legal documents, including contracts, permits, organizational documents, and consents. We anticipate that there will be codes for each jurisdiction, in each language. For international dealings and coordination, there will be at least one "global" code.
+* http://www.commonaccord.org ; https://github.com/CommonAccord
+
+## Docracy
+* @bryangw
+* Contract Review Service 
+* Open collection of legal documents
+* http://www.docracy.com
+
+## KM Standards
+* @bryangw
+* Contract Review Service
+* KM Standards allows you to build model forms from your own agreements, audit entire contract sets, and quickly review incoming contracts.
+* http://kmstandards.com
+
+## Unbundled Attorney
+* @bryangw
+* Referral Service
+* Unbundled Attorney is a lead generation service that delivers exclusive leads directly into your inbox in realtime. Let us handle the marketing so you can focus on serving your clients.
+* https://www.unbundledattorney.com
+
+## Slack
+* @bryangw
+* Communication
+* The whole point of slack is to improve the user experience of communicating online. This is accomplished by creating channels for an organization that can be broken down into different channels. Channels can be public or private and can include many users, two users, or one user. The real benefit to slack, however, is that it has an api that allows for greater integration with external tools. For instance, on a more basic level, slack integrates with Microsoft Office. On a more advanced level, slack can pull case names for you using a program like this: https://github.com/anseljh/casebot
+* https://slack.com/is
+
 
