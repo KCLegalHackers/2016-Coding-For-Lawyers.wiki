@@ -86,9 +86,16 @@ The catalog of tools will be listed here:
 
 ## Spideroak
 * Encryption
+* https://spideroak.com
+
+## Tuta Nota
+* Encryption
+* http://tutanota.de
 
 ## Proton Mail
 * Encryption
+* https://protonmail.com
 
 ## PGP
 * Encryption
+* http://www.pgpi.org/doc/pgpintro/
