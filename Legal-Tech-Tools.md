@@ -84,6 +84,32 @@ The catalog of tools will be listed here:
 * Atom is a great text editor that is more intuitive than the idle editor
 * https://atom.io
 
+
+## DocAssemble
+* @JWhiteheadMO
+* Document interview and assembly
+* Watching: an open source interview and assembly platform, based on YAML, Python and bootstrap.  An open (and maybe better) alternative to Hotdocs, A2J platforms. 
+* [http://docassemble.org](http://docassemble.org); https://github.com/jhpyle/docassemble
+
+## Harvest
+* @JWhiteheadMO
+* Time & Billing
+* Time, billing and invoicing for freelancers.  Mobile apps, project budgeting, easy teams building. Integrates with stripe for payments, Asana, Quickbooks, Xero, and others. Approx. $10-$12/pp/mo. 
+* [http://try.hrv.st/3-76182](http://try.hrv.st/3-76182) (referral/discount) or www.getharvest.com 
+* Integrations: https://www.getharvest.com/add-ons
+
+## MileIQ
+* @JWhiteheadMO
+* App / Productivity
+* Automatically capture the deduction for all of those business miles that you now miss. Owned by Microsoft.  $60/yr for >40 trips / month.    
+* [https://www.mileiq.com/invite/DFSOJ](https://www.mileiq.com/invite/DFSOJ) (referral/discount) OR  https://www.mileiq.com/
+
+## Uberconference
+* @JWhiteheadMO
+* Conference Calling
+* A slick interface for conference calls.  No PINs. Know who called in, who is talking, mute background noise, call-out to participants, screen sharing, HD Audio via computer, integrate with Google Hangouts, call stats, and more.  Limited free plan with advertising; $10/mo for "pro" features.
+* [https://www.uberconference.com](https://www.uberconference.com)
+
 ## Spideroak
 * Encryption
 * https://spideroak.com
