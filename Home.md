@@ -130,7 +130,6 @@ On an individual level, we hope that each participant comes away from this proje
 
 ###10/11/16 - Week 6 - Udemy Videos: Section 10: Regular Expressions
 
-
   * Regular expressions are mini-language for specifying text patterns. Writing code to do pattern matching without regular expressions is a huge pain
   * Regex strings often use \ backslashes (like \d) so they are often raw strings: r’\d\
   * Import the re module first
@@ -174,3 +173,41 @@ On an individual level, we hope that each participant comes away from this proje
   * Using \1, \2, and so on will substitute 1, 2, etc. in the regex pattern
   * Passing re.VERBOSE lets you add whitespace and comments to the regex string passed to re.compile()
   * If you want to pass multiple arguments (re.DOTALL, re.IGNORECASE, re.VERBOSE), combine them with the | bitwise operator.
+
+###10/18/16 - Week 7 - Udemy Videos: Section 11:Files, Section 12: Debugging
+  *Files have a  name and a path
+  * The root folder is the lowest folder. It’s C:\ on Windows and / on Linux and Mac
+  * In a file path, the folders and filenames are separated by backslashed on Windows and forward slashes on Linux and Mac
+  * Use the os.path.join() function to combine folders with the correct slash
+  * The current working directory is the folder that any relative paths are relative to
+  * os.getcwd() will return the current working directory
+  * Absolute paths begin with the root folder, relative paths do not
+  * The . folder represents “this folder,” the .. folder represents “the parent folder”
+  * os.path.abspath() returns an absolute path form of the path passed to it
+  * os.path.isabs() returns True if the path passed to it is absolute
+  * os.path.relpath() returns the relative path between two paths passed to it
+  * os.makedirs() can make folders
+  * os.path.getsize() returns a file’s size
+  * os.listdir() returns a list of strings of filenames
+  * os.path.exists() returns True if the filename passed to it exists
+  * os.path.isfile() and os.path.isdir() return True if they were passed a filename or file path
+
+  * open() will return a file object which has reading and writing-related methods
+  * Pass ‘r’ (or nothing) to open() the file in read mode, ‘w’ for write mode, ‘a’ for append mode
+  * Opening a nonexistent filename in write or append mode will create that file. 
+  * Call read() or write() to read the contents of a file or write a string to a file.
+  * Call readlines() to return a list of strings of the file’s content.
+  * Call close() when you are done with the file.
+  * The shelve module can store Python values in a binary module.
+  * shelve.open() returns a dictionary-like shelf value.
+
+  * In the shutil (shell utilities) module, shutil.copy() will copy a file
+  * shutil.copytree() will copy a folder
+  * shutil.move() will move a folder or rename it
+
+  * os.unlink() will delete a file
+  * os.rmdir() will delete a folder (but the folder must be empty
+  * shutil.rmtree() will delete a folder and all its contents
+  * Deleting can be dangerous so do a dry run first.
+  * send2trash.send2trash() will send a file or folder to the recycling bin
+  *  *must install the send2trash module from pip.exe* 
