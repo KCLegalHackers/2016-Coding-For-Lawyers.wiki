@@ -211,3 +211,26 @@ On an individual level, we hope that each participant comes away from this proje
   * Deleting can be dangerous so do a dry run first.
   * send2trash.send2trash() will send a file or folder to the recycling bin
   *  *must install the send2trash module from pip.exe* 
+
+  * For “Walking a Directory Tree” *see video* 
+
+  * You can raise your own exceptions: raise Exception(‘This is the error message.’)
+  * You can also use assertions: assert condition, ‘Error message’
+  * Assertions are for detecting programmer error that are not meant to be recovered from
+  * User errors should raise exceptions
+
+  * The logging module lets you display logging messages
+  * Log messages create a breadcrumb trail of what your program is doing
+  * After calling basicConfig() to set up logging, call logging.debug() to create a log message
+  * When done, you can disable the log messages with logging.disable(logging.CRITICAL) up near the top of the program
+  * The five log levels are: DEBUG, INGO, WARNING, ERROR, and CRITICAL
+  * You can also log a file instead of the screen with the filename keyword argument to the basicConfig() function
+
+  * The debugger is a tool that lets you execute Python code one line at a time and shows you the values in variables
+  * Open the Debug Control window the Debug > Debugger before running the program.
+  * The Over button will step over the current line of code and pause on the next one
+  * The step button will step into a function call
+  * The Out button will step out of the current function you are in
+  * The Go button will continue the program until the next breakpoint or end of the program 
+  * The Quit button will immediately terminate the program
+  * Breakpoints can be set by right-clicking the file editor window and selecting “Set Breakpoint"
