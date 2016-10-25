@@ -263,7 +263,7 @@ Web Scraping
   * The submit() method will simulate clicking on the Submit button for a form
   * The browser can also be controlled with these methods: back(), forward(), refresh(), quit()
 
-  * Editing Excel, PDF, and Word documents
+Editing Excel, PDF, and Word documents
   * The OpenPyXL third-party module handles Excel spreadsheets (.xlsx files).
   * openpyxl.load_workbook(filename) returns a Workbook object
   * get_sheet_names() and get_sheet_by_name() help get Worksheet objects
