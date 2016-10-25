@@ -234,3 +234,60 @@ On an individual level, we hope that each participant comes away from this proje
   * The Go button will continue the program until the next breakpoint or end of the program 
   * The Quit button will immediately terminate the program
   * Breakpoints can be set by right-clicking the file editor window and selecting “Set Breakpoint"
+
+###10/18/16 - Week 8 - Udemy Videos: Section 13: Web Scraping, Section 14: Excel, Word, and PDF Documents
+
+Web Scraping
+  * Python comes with a webbrowser module, which has a function called open, which you can pass a string to open up a web browser
+  * The requests module is a third-party module for downloading web pages and files
+  * requests.get() returns a Response object
+  * The raise_for_status() Response method will raise an exception if the download failed
+  * You can save a downloaded file to your hard drive with calls to the iter_content() method
+
+  * Web pages are plaintext files formatted as HTML
+
+  * HTML can be parsed with the BeautifulSoup module
+  * BeautifulSoup is imported with the name bs4
+  * Pass the string with the HTML to the bs4.BeautifulSoup() function to get a Soup object
+  * The Soup object has a select() method that can be passed a string of the CSS selector for an HTML tag
+  * You can get a CSS selector string from the browser’s developer tools by right-clicking the element and selecting Copy CSS Path
+  * The select() method will return a list of matching Element objects
+
+  * To import selenium, you need to run: from selenium import web driver
+  * To open the browser, run: browser = web driver.Firefox()
+  * To send the browser to a URL, run: browser.get(‘http://inventwithpython.com')
+  * The browser.find_elements_by_css_selector() method will return a list of WebElement objects
+  * WebElement objects have a text variable that contains the element’s HTML in a string
+  * The click() method will click on an element in the browser
+  * The send_keys() method will type into a specific element in the browser
+  * The submit() method will simulate clicking on the Submit button for a form
+  * The browser can also be controlled with these methods: back(), forward(), refresh(), quit()
+
+  * Editing Excel, PDF, and Word documents
+  * The OpenPyXL third-party module handles Excel spreadsheets (.xlsx files).
+  * openpyxl.load_workbook(filename) returns a Workbook object
+  * get_sheet_names() and get_sheet_by_name() help get Worksheet objects
+  * The square brackets in sheet[‘A1’] get Cell objects
+  * Cell objects have a value member variable with the content of that cell
+  * The cell() method also returns a Cell object from a sheet
+
+  * You can view and modify a sheet’s name with its title member variable
+  * Changing a cell’s value is done using the square brackets, just like changing a value in a list or dictionary
+  * Changes you make to the workbook object can be saved with the save() method
+
+  * The PyPDF2 module can read and write PDFs
+  * Opening a PDF is done by calling open() and passing the file object to PdfFileReader()
+  * A Page object can be obtained with the extractText() method, which can be imperfect
+  * New PDFs can be made from PdfFileWriter()
+  * New pages can be appended to a writer object with the addPage() method
+  * Call the write() method to save its changes
+
+  * Python-Docx can read and write .docx Word files
+  * Open to a Word file with docx.Document()
+  * Access one of the Paragraph objects from the paragraphs member variable, which is  list of paragraph objects.
+  * Paragraph objects have a text member variable containing the text as a string value.
+  * Paragraphs are composed of “runs”. The runs member variable of a Paragraph object contains a list of Run objects
+  * Run objects also have a text member variable
+  * Run objects have a bold, italic, and underline member variables which can be set to True or False
+  * Paragraph and run objects have a style member variable that can be set to one of Word’s built-in styles
+  * Word files can be created by calling add_paragraph() and add_run() to spend text content
