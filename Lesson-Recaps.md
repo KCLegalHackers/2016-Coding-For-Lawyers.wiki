@@ -290,3 +290,42 @@ Below is a log of the assignments covered and a bulleted recap of what issues we
   * Run objects have a bold, italic, and underline member variables which can be set to True or False
   * Paragraph and run objects have a style member variable that can be set to one of Word’s built-in styles
   * Word files can be created by calling add_paragraph() and add_run() to spend text content
+
+## 11/1/16 - Week 9 - Udemy Videos: Section 15: Email, Section 16: GUI Automation
+
+####Email
+  * import smtplib
+  * call smtp function, passing it the domain name of your email provider
+    * example: 
+      * variable = smtplib.SMTP(‘smtp.gmail.com’, 587)
+      * variable.ehlo()
+      * variable.starttls()
+      * variable.login(‘senderEmailAddress.gmail.com’, ‘password')
+      * variable.sendmail(‘senderEmailAddress.gmail.com’, ‘recipientEmailAddress’, ‘Subject: So long… \n\nDear Recipient,\n What a long strange trip its been.\n\nSender’)
+  * Full documentation for IMAP module available at https://impaclient.readthedocs.org
+  * Full documentation for pyzmail module available at http://www.magiksys.net/pyzmail
+  * Also available at https://automatetheboringstuff.com/chapter16
+
+##GUI Automation
+  * Controlling the mouse and keyboard is called GUI automation
+  * The PyAutoGUI Third-party module has many functions to control the mouse and the keyboard
+  * pyautogui.size() returns the screen resolution, pyautogui.position() returns the mouse position, both as a tuple of two ints
+  * pyautogui.moveTo() moves the mouse to an x, y coordinate
+  * The mouse move is instant, unless you pass an int for the duration keyword argument
+  * pyautogui.moveRel() moves the mouse relative to its current position
+  * pyautogui’s click(), doubleClick(), rightClick(), and middleClick() click the mouse buttons
+  * dragTo() and dragRel() will move the mouse while holding down a mouse button
+  * If your program gets out of control, quickly move the mouse cursor to the top-left
+  * There’s more documentation at pyautogui.readthedocs.org
+
+  * PyAutoGUI’s virtual key presses will go to the window that currently has focus
+  * typewrite() can be passed a string of characters to type. It also has an interval keyword argument
+  * Passing a list of strings to typewrite() lets you use hard-to-type keyboard keys, like ‘shift’ or ‘f1’
+  * These keyboard key strings are in the pyautogui.KEYBOARD_KEYS list
+  * pyautogui.hotkey() can be used for keyboard shortcuts, like Ctrl+O
+
+  * A screenshot is an image of the screen’s content
+  * The pyautogui.screenshot() will return an Image object of the screen, or you can pass it a filename to save it to a file.
+  * locateOnScreen() is passed a sample image file, and returns the coordinates of where it is open on the screen.
+  * locateCenterOnScreen() will return an (x, y) tuple of where the image is on the screen
+  * Combining the keyboard/mouse/screenshot functions lets you make awesome stuff! :)
